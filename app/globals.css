@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#0b0f14;color:#e8eef5}
+a{color:inherit}.app{display:flex;min-height:100vh}.side{width:250px;background:#101722;border-right:1px solid #1e2a3a;padding:24px;position:sticky;top:0;height:100vh}
+.logo{font-size:22px;font-weight:800}.logo span{color:#f5b942}.muted{color:#93a4b8;font-size:13px;line-height:1.5}
+.nav{margin-top:28px;display:grid;gap:8px}.nav a{padding:11px 12px;border-radius:10px;text-decoration:none;color:#c7d3e2}.nav a.active,.nav a:hover{background:#1a2637;color:#fff}
+.main{flex:1;padding:28px;max-width:1280px;margin:auto;width:100%}h1{font-size:32px;margin:0 0 6px}h2{font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:22px 0}.card{background:#121b28;border:1px solid #1e2a3a;border-radius:16px;padding:18px}
+.stat{font-size:34px;font-weight:800}.gold{color:#f5b942}.green{color:#4ade80}.blue{color:#60a5fa}
+.cols{display:grid;grid-template-columns:1.65fr 1fr;gap:16px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:12px 8px;border-bottom:1px solid #1e2a3a;vertical-align:top}th{color:#93a4b8;font-weight:600}
+.badge{display:inline-block;padding:4px 9px;border-radius:999px;background:#23334a;font-size:12px}.badge.visit{background:#14532d}.badge.new{background:#713f12}
+button{background:#f5b942;color:#111;border:0;padding:10px 15px;border-radius:10px;font-weight:700;cursor:pointer}button:disabled{opacity:.55}button.ghost{background:#1a2637;color:#fff}
+input,select,textarea{width:100%;background:#0b1220;border:1px solid #26374d;color:#fff;border-radius:10px;padding:11px;margin:5px 0 12px}
+label{font-size:13px;color:#aebdd0}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.between{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.transcript{display:grid;gap:10px}.bubble{background:#0b1220;border:1px solid #22334a;border-radius:12px;padding:11px}.bubble b{color:#f5b942}
+.visit{border-left:3px solid #4ade80;padding-left:12px;margin:12px 0}.notice{background:#2a2110;border:1px solid #f5b94266;border-radius:12px;padding:14px}
+@media(max-width:900px){.side{display:none}.grid{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.main{padding:18px}}
